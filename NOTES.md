@@ -24,7 +24,11 @@ Gate: UTF-8 text, 1 to 180 characters. If two entries tie exactly, the shorter t
 | 8 | Humans | Agents grade themselves on passing tests, and no test catches an app nobody wants to open | 148 |
 | 9 | Agents | Everyday apps are a form, a list and a login, and agents will have built that a million times | 162 |
 
-## Pick: #1
+## Pick: #1, tightened in pass 2
+
+Final (171 chars): "Agents win by 2027, because a great everyday app is just a mediocre one fixed 400 times, and agents are the only developers who never get bored, burn out, or get acquired."
+
+Pass 2 changes: the sentence now opens with the verdict and the deadline ("Agents win by 2027"), and "good" became "great" so the great/mediocre contrast is sharper.
 
 - Criterion 1: it opens with "Agents" and gives a mechanism, not a mood.
 - Criterion 2: it redefines "better" as the number of fixes an app gets, which can be argued against.
