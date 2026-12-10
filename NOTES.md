@@ -26,7 +26,7 @@ Gate: UTF-8 text, 1 to 180 characters. If two entries tie exactly, the shorter t
 
 ## Pick: #1, tightened in pass 2
 
-Final (171 chars): "Agents win by 2027, because a great everyday app is just a mediocre one fixed 400 times, and agents are the only developers who never get bored, burn out, or get acquired."
+Final (170 chars, comma before "because" removed after review): "Agents win by 2027 because a great everyday app is just a mediocre one fixed 400 times, and agents are the only developers who never get bored, burn out, or get acquired."
 
 Pass 2 changes: the sentence now opens with the verdict and the deadline ("Agents win by 2027"), and "good" became "great" so the great/mediocre contrast is sharper.
 
